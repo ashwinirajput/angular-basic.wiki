@@ -4,7 +4,7 @@ In this tutorial you are going to learn how to build Mobile/Desktop app in Angul
 
 # Topic going to be Covered
 
-`project-setup, How to create component, Data Binding,Multiple Component, parent-child relation, Listing, Service, Forms(normal,Dynamic), Router, Http.`
+`project-setup, How to create component, Data Binding,Multiple Component, parent-child relation, Service, Forms(normal,Dynamic), Router,Pipe,Directive,Http,rest-api service,Reusable Listing,Reusable Form,LocalStorage,CookieStorage,auto-session timeOut.`
 
 
 ## Basic Idea
@@ -17,10 +17,6 @@ You'll learn enough core Angular to get started and gain confidence that Angular
 
 1. 5-Aug-2017 (Setup-process, How to create component, Data Binding)
 2. 6-Aug-2017 ( Multiple Component, parent-child relation)
-3. 12-Aug-2017 ( Service, Forms Normal )
-4. 13-Aug-2017 ( Forms Dynamic )
-5. 14-Aug-2017 ( Forms Validation )
-6. 15-Aug-2017 ( Router )
 
 
 
