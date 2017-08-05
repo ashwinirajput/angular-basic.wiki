@@ -54,8 +54,8 @@ for more Info https://angular.io/guide/quickstart
 
   <input [ngModel]="name" (ngModelChange)="name=$event">
 
-  when you use like [ngModel] then its like one way data binding and (ngModelChange) detect any changes in input
-  you will learn more about this in upcoming tutorial.
+  when you use like [ngModel] then its like one way data binding and (ngModelChange)
+  detect any changes in input you will learn more about this in upcoming tutorial.
 
 
 
