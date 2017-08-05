@@ -2,9 +2,14 @@
 
  src
     app
-       app.component.css
+       css
+         hero.css
+       hero
+         hero.ts
+       hero-detail
+         hero-detail.component.html
+         hero-detail.component.ts
        app.component.html
-       app.component.spec.ts
        app.component.ts
        app.module.ts
     assets
