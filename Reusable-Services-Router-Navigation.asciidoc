@@ -1,0 +1,58 @@
+* Services
+
+  A service is used when a common functionality needs to be provided to various modules. For example, we could 
+  have a database functionality that could be reused among various modules
+  Create a separate class which has the injectable decorator. The injectable decorator allows the functionality 
+  of this class to be injected
+
+         import { Injectable } from '@angular/core';
+         @Injectable() 
+             export class classname {  
+         }
+
+* Router 
+
+  Routing helps in directing users to different pages based on the option they choose on the main page. Hence, 
+  based on the option they choose, the required Angular Component will be rendered to the user.<base href>
+  Open index.html and ensure there is a <base href="..."> element (or a script that dynamically sets this 
+  element) at the top of the <head> section.
+     
+   <head>
+       <base href="/">
+    </head>
+
+  * Configure routes
+    Create a configuration file for the app routes.
+    Routes tell the router which views to display when a user clicks a link or pastes a URL into the browser 
+    address bar.
+    
+    import { RouterModule }   from '@angular/router';
+    @NgModule({
+    imports:[
+      RouterModule.forRoot([
+       {
+          path:'heroes',
+          component:HeroesListComponent
+       }
+     ])
+   ]})
+
+  * Router links
+    Users shouldn't have to paste a route URL into the address bar. Instead, add an anchor tag to the template 
+    that, when clicked, triggers navigation to the HeroesComponent.
+     
+    AppComponent now looks:
+    import { Component } from '@angular/core';
+    @Component({
+    selector: 'my-app',
+    template: `
+      <h1>{{title}}</h1>
+      <a routerLink="/heroes">Heroes</a>
+      <router-outlet></router-outlet>
+    `
+   })
+   export class AppComponent {
+      title = 'Tour of Heroes';
+   }
+  
+  
