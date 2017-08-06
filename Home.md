@@ -16,7 +16,7 @@ You'll learn enough core Angular to get started and gain confidence that Angular
 ### Release Date
 
 1. 5-Aug-2017 (Setup-process, How to create component, Data Binding)
-2. 6-Aug-2017 ( Multiple Component, parent-child relation)
+2. 6-Aug-2017 ( Multiple Component, parent-child relation,router,service)
 
 
 
